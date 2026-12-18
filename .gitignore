@@ -1,0 +1,4 @@
+*.vcd
+*.vvp
+*.out
+.DS_Store
